@@ -58,8 +58,16 @@ The build output will be in `build/web/` directory.
 ### Namecheap Hosting
 
 1. Build the web app: `flutter build web --release`
-2. Upload `build/web/` contents to your Namecheap hosting via File Manager or FTP
-3. Configure domain to point to the hosting directory
+2. Upload `build/web/` contents to your Namecheap hosting via File Manager
+
+## Support
+
+For support, email sivakumaraa@gmail.com or open an issue in the GitHub repository.
+
+## Author
+
+**Sivakumar AA**  
+ sivakumaraa@gmail.com
 
 ## License
 
